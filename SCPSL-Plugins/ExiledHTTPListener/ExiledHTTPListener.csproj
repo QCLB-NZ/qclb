@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(SCPSL_SERVER)\SCPSL_Data\Managed\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Assembly-CSharp-firstpass" HintPath="$(SCPSL_SERVER)\SCPSL_Data\Managed\Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(SCPSL_SERVER)\SCPSL_Data\Managed\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(SCPSL_SERVER)\SCPSL_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="Mirror" HintPath="$(SCPSL_SERVER)\SCPSL_Data\Managed\Mirror.dll" Private="false" />
+    <Reference Include="Exiled.API" HintPath="$(EXILED)\Exiled.API.dll" Private="false" />
+    <Reference Include="Exiled.Events" HintPath="$(EXILED)\Exiled.Events.dll" Private="false" />
+    <Reference Include="Exiled.Loader" HintPath="$(EXILED)\Exiled.Loader.dll" Private="false" />
+    <Reference Include="Exiled.Permissions" HintPath="$(EXILED)\Exiled.Permissions.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>
